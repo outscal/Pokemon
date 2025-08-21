@@ -1,22 +1,174 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <Filter Include="Source Files">
-      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
-      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
-    </Filter>
-    <Filter Include="Header Files">
-      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
-      <Extensions>h;hh;hpp;hxx;hm;inl;inc;ipp;xsd</Extensions>
-    </Filter>
     <Filter Include="Resource Files">
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="include">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="main.cpp">
-      <Filter>Source Files</Filter>
+    <ClCompile Include="BattleManager.cpp">
+      <Filter>src</Filter>
     </ClCompile>
+    <ClCompile Include="BattleState.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="Game.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="Grass.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="player.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="Pokemon.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="PokemonChoice.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="PokemonType.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="ProfessorOak.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="utility.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="WildEncounterManager.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="Pikachu.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="Pidgey.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="Caterpie.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="Zubat.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="Charmander.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="Squirtle.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="Bulbasaur.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="Move.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="MoveName.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="IStatusEffect.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="ParalyzedEffect.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="StatusEffectType.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="BurnedEffect.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="Poised.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="PokemonType.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="PokemonChoice.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="utility.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="player.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="Pokemon.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="ProfessorOak.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="Grass.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="WildEncounterManager.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="BattleManager.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="BattleState.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="Pikachu.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="Pidgey.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="Caterpie.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="Zubat.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="Charmander.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="Squirtle.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="Bulbasaur.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="Move.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="MoveName.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="IStatusEffect.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="ParalyzedEffect.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="StatusEffectType.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="BurnedEffect.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="Poised.h">
+      <Filter>include</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
