@@ -1,5 +1,32 @@
 #include <iostream>
 
+enum class PokemonChoice {
+    BULBASAUR = 1,
+    CHARMANDER,
+    SQUIRTLE,
+    InvalidChoice = -1
+};
+
+enum class PokemonType {
+    FIRE,
+    ELECTRIC,
+    WATER,
+    EARTH,
+    NORMAL
+};
+
+enum class HealingItems {
+    Potion,
+    Elixir
+};
+
+enum class BattleItems {
+    Potion,
+    Elixir
+};
+
+
+
 int main() {
 
     std::cout << "Enter your name!" << std::endl;
@@ -13,6 +40,7 @@ int main() {
 	std::cout << "Which Pokemon would you like to choose? Enter the number: ";
 
     int pokemonChoice{};
+    PokemonChoice chosenPokemon{ PokemonChoice::InvalidChoice};
     std::cin >> pokemonChoice;
 
     std::string pokemonChoiceResponse;
@@ -21,19 +49,26 @@ int main() {
     {
     case 1:
         pokemonChoiceResponse = "Bulbasar is a 'natural' choice.";
+        chosenPokemon = PokemonChoice::BULBASAUR;
         break;
     case 2:
         pokemonChoiceResponse = "Charmander is a 'fiery' choice.";
+        chosenPokemon = PokemonChoice::CHARMANDER;
         break;
     case 3:
         pokemonChoiceResponse = "Squirtle is a 'wet' choice.";
+        chosenPokemon = PokemonChoice::SQUIRTLE;
         break;
     default:
-        pokemonChoiceResponse = "You should choose one of the three options.";
+        std::cout << "You didn't pick right... Let me get one for you then." << std::endl;
+        pokemonChoiceResponse = "My choice will 'shock you'... I choose Pikachu!";
+        chosenPokemon = PokemonChoice::InvalidChoice;
         break;
     }
 
     std::cout << pokemonChoiceResponse << std::endl;
+    std::cout << static_cast<int>(chosenPokemon) << std::endl;
+
 
     return 0;
 }
